@@ -1,0 +1,262 @@
+:root{
+    --ink:#2b2420;
+    --cream:#f5efe4;
+    --clay:#b5551c;
+    --moss:#5c6b4f;
+    --sand:#e4d6bd;
+    --line: rgba(43,36,32,0.12);
+    --radius: 14px;
+    --gap: clamp(1rem, 2.5vw, 2rem);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body{
+    margin:0;
+    font-family: "Georgia", "Iowan Old Style", serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  img{ max-width:100%; display:block; }
+
+  h1,h2,h3{
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.5em;
+  }
+
+  .eyebrow{
+    font-family: "Trebuchet MS", sans-serif;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    color: var(--clay);
+    font-weight: 700;
+  }
+
+  .wrap{
+    width: min(1100px, 92%);
+    margin-inline: auto;
+  }
+
+  /* ---------- HEADER / NAV ---------- */
+  header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 0.9rem 0;
+  }
+  .brand{
+    font-family:"Trebuchet MS",sans-serif;
+    font-weight:800;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    color: var(--ink);
+    text-decoration:none;
+  }
+  .brand span{ color: var(--clay); }
+
+  .nav-links{
+    list-style:none;
+    display:flex;
+    gap: 1.6rem;
+    margin:0; padding:0;
+  }
+  .nav-links a{
+    color: var(--ink);
+    text-decoration:none;
+    font-family:"Trebuchet MS",sans-serif;
+    font-size:0.95rem;
+    padding: 0.4rem 0.2rem;
+    border-bottom: 2px solid transparent;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{
+    border-bottom-color: var(--clay);
+  }
+
+  .menu-btn{
+    display:none;
+    width:44px; height:44px;
+    align-items:center; justify-content:center;
+    background:var(--ink);
+    color:var(--cream);
+    border:none;
+    border-radius:8px;
+    font-size:1.3rem;
+    cursor:pointer;
+  }
+  .menu-btn:focus-visible, a:focus-visible, button:focus-visible{
+    outline: 3px solid var(--clay);
+    outline-offset: 2px;
+  }
+
+  /* popover-driven mobile nav */
+  #mobile-nav[popover]{
+    margin: 0; inset: auto 0 0 0;
+    width: 100%;
+    border: none;
+    border-top: 1px solid var(--line);
+    border-radius: var(--radius) var(--radius) 0 0;
+    background: var(--sand);
+    padding: 1.2rem 6%;
+  }
+  #mobile-nav ul{
+    list-style:none; margin:0; padding:0;
+    display:flex; flex-direction:column; gap:0.4rem;
+  }
+  #mobile-nav a{
+    display:block;
+    padding: 0.8rem 0.4rem;
+    color:var(--ink);
+    text-decoration:none;
+    font-family:"Trebuchet MS",sans-serif;
+    font-size:1.05rem;
+    min-height:44px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding: clamp(2.5rem, 6vw, 5rem) 0;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+    align-items:center;
+  }
+  .hero h1{
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height:1.05;
+  }
+  .hero p{
+    font-size: clamp(1rem, 1.6vw, 1.15rem);
+    max-width: 46ch;
+    color: #4a423b;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    padding: 0.7rem 1.4rem;
+    background: var(--clay);
+    color: var(--cream);
+    text-decoration:none;
+    border-radius: 999px;
+    font-family:"Trebuchet MS",sans-serif;
+    font-weight:700;
+    font-size:0.95rem;
+    border:none;
+    cursor:pointer;
+  }
+  .hero-photo{
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, var(--moss), var(--clay));
+    border-radius: var(--radius);
+  }
+
+  /* ---------- BEANS / GRID SECTION ---------- */
+  section{ padding: clamp(2rem, 5vw, 4rem) 0; }
+  .section-head{ margin-bottom: 1.6rem; max-width: 60ch; }
+
+  .card-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: var(--gap);
+  }
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.4rem;
+    display:flex;
+    flex-direction:column;
+    gap: 0.6rem;
+  }
+  .card .tag{
+    align-self:flex-start;
+    background: var(--sand);
+    color: var(--ink);
+    font-family:"Trebuchet MS",sans-serif;
+    font-size:0.72rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+  }
+  .card h3{ font-size:1.15rem; }
+  .card p{ margin:0; font-size:0.95rem; color:#57504a; flex-grow:1; }
+  .price{ font-family:"Trebuchet MS",sans-serif; font-weight:800; color:var(--clay); }
+
+  .split{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+    align-items:center;
+    background: var(--moss);
+    color: var(--cream);
+    border-radius: var(--radius);
+    padding: clamp(1.6rem, 4vw, 3rem);
+  }
+  .split h2{ color:#fff; }
+  .split-photo{
+    aspect-ratio: 1/1;
+    background: rgba(255,255,255,0.15);
+    border-radius: var(--radius);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background: var(--ink);
+    color: var(--sand);
+    padding: clamp(2rem,4vw,3rem) 0 1.4rem;
+    margin-top: 2rem;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+  .footer-links{
+    list-style:none; margin:0; padding:0;
+    display:flex; flex-wrap:wrap; gap: 1.2rem 1.6rem;
+  }
+  .footer-links a{ color:var(--sand); text-decoration:none; font-family:"Trebuchet MS",sans-serif; font-size:0.9rem;}
+  .fine{ margin-top:1.6rem; font-size:0.8rem; opacity:0.7; font-family:"Trebuchet MS",sans-serif;}
+
+  /* ================= BREAKPOINTS (mobile-first, content driven) ================= */
+
+  /* Tablet and up: show inline nav, two-column hero, split section */
+  @media (min-width: 768px){
+    .menu-btn{ display:none; }
+    .nav-links{ display:flex; }
+    .hero-grid{ grid-template-columns: 1.1fr 0.9fr; }
+    .split{ grid-template-columns: 0.9fr 1.1fr; }
+    .footer-grid{ grid-template-columns: 1.4fr 1fr 1fr; }
+  }
+
+  /* Below tablet: hide inline nav links, show hamburger */
+  @media (max-width: 767.98px){
+    .nav-links{ display:none; }
+    .menu-btn{ display:inline-flex; }
+  }
+
+  /* Small phones: tighten card grid to single column, stack hero button full width */
+  @media (max-width: 479.98px){
+    .card-grid{ grid-template-columns: 1fr; }
+    .btn{ width:100%; }
+  }
+
+  /* Desktop: widen card grid rhythm */
+  @media (min-width: 1024px){
+    .card-grid{ grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }

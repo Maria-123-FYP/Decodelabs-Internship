@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qehwa Studio  Small-Batch Roastery</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav-row" aria-label="Primary">
+    <a href="#top" class="brand">Qehwa <span>Studio</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#beans">Beans</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-btn" popovertarget="mobile-nav" aria-label="Open menu">☰</button>
+  </nav>
+
+  <div id="mobile-nav" popover>
+    <ul>
+      <li><a href="#beans" popovertarget="mobile-nav" popovertargetaction="hide">Beans</a></li>
+      <li><a href="#story" popovertarget="mobile-nav" popovertargetaction="hide">Our Story</a></li>
+      <li><a href="#visit" popovertarget="mobile-nav" popovertargetaction="hide">Visit</a></li>
+      <li><a href="#contact" popovertarget="mobile-nav" popovertargetaction="hide">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Small-batch · Rawalpindi</p>
+        <h1>Coffee roasted the way qehwa is brewed slow, deliberate, shared.</h1>
+        <p>We source green beans from three regions and roast them in small drums, twice a week, so every bag reaches you within days of roasting.</p>
+        <a href="#beans" class="btn">Explore the beans</a>
+      </div>
+      <img class="hero-photo" src="https://picsum.photos/seed/qehwa-beans/900/675" alt="Warm-toned photo of roasted coffee beans">
+    </div>
+  </section>
+
+  <section id="beans">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">This week's roast</p>
+        <h2>Three beans, three moods</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">Light roast</span>
+          <h3>Kashmir Highland</h3>
+          <p>Floral and bright, with a citrus finish. Best brewed pour-over.</p>
+          <span class="price">Rs. 1,450 / 250g</span>
+        </article>
+        <article class="card">
+          <span class="tag">Medium roast</span>
+          <h3>Murree Valley Blend</h3>
+          <p>Balanced body, notes of jaggery and toasted almond.</p>
+          <span class="price">Rs. 1,250 / 250g</span>
+        </article>
+        <article class="card">
+          <span class="tag">Dark roast</span>
+          <h3>Chakwal Reserve</h3>
+          <p>Deep and smoky, built for milk-forward cups and qehwa fans.</p>
+          <span class="price">Rs. 1,350 / 250g</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="split">
+        <img class="split-photo" src="https://picsum.photos/seed/qehwa-team/700/700" alt="Photo of the roastery team at work">
+        <div>
+          <p class="eyebrow" style="color:#e4d6bd;">Since 2023</p>
+          <h2>A two-person roastery that grew into a neighbourhood habit</h2>
+          <p>What started as weekend roasting for friends is now a small shop where regulars know their order by name. We keep batches small on purpose — it's the only way we can taste-test everything before it ships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Come by</p>
+        <h2>Visit the roastery</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Hours</h3>
+          <p>Mon–Sat, 10am to 8pm. Closed Sundays for roasting and rest.</p>
+        </article>
+        <article class="card">
+          <h3>Location</h3>
+          <p>Saddar Road, Rawalpindi — two minutes' walk from the main bazaar.</p>
+        </article>
+        <article class="card">
+          <h3>Cupping sessions</h3>
+          <p>Free public tastings every first Saturday of the month.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap footer-grid">
+    <div>
+      <a href="#top" class="brand" style="color:#fff;">Qehwa <span style="color:var(--clay);">Studio</span></a>
+      <p style="max-width:32ch; font-size:0.9rem; opacity:0.85;">Small-batch coffee, roasted twice weekly in Rawalpindi.</p>
+    </div>
+    <div>
+      <h3 style="color:#fff; font-size:0.95rem;">Explore</h3>
+      <ul class="footer-links" style="flex-direction:column; gap:0.6rem;">
+        <li><a href="#beans">Beans</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="color:#fff; font-size:0.95rem;">Reach us</h3>
+      <ul class="footer-links" style="flex-direction:column; gap:0.6rem;">
+        <li><a href="mailto:hello@qehwastudio.pk">hello@qehwastudio.pk</a></li>
+        <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="wrap fine">© 2026 Qehwa Studio. Built for DecodeLabs Frontend Internship — Project 2, Responsive Web Layout.</p>
+</footer>
+
+</body>
+</html>
