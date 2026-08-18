@@ -1,0 +1,262 @@
+:root {
+  --bg-color: #FFF8F0;
+  --text-color: #2E1F14;
+  --card-bg: #FFFFFF;
+  --accent: #A65B2A;
+  --accent-dark: #7A4420;
+  --border-color: #E8D9C8;
+  --shadow: rgba(46, 31, 20, 0.08);
+}
+
+body.is-dark-mode {
+  --bg-color: #1E1712;
+  --text-color: #F3E9DD;
+  --card-bg: #2A2019;
+  --accent: #D89457;
+  --accent-dark: #E8AA71;
+  --border-color: #3D3025;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.theme-toggle {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 3rem 1.5rem 2rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+/* ===== ORDER SECTION ===== */
+.order-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.order-section h2,
+.faq-section h2 {
+  margin-bottom: 1.5rem;
+  color: var(--accent);
+}
+
+.product-card {
+  display: flex;
+  gap: 1.2rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 12px var(--shadow);
+  align-items: center;
+}
+
+.product-card__img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.product-card__info {
+  flex: 1;
+}
+
+.product-card__info h3 {
+  margin-bottom: 0.2rem;
+}
+
+.product-card__price {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.per-cup {
+  font-weight: 400;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.qty-btn:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.qty-value {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.add-to-cart {
+  display: block;
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart:hover {
+  background-color: var(--accent-dark);
+}
+
+.add-to-cart.is-added {
+  background-color: #4CAF50;
+}
+
+.cart-summary {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+/* ===== FAQ SECTION ===== */
+.faq-section {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  background: var(--card-bg);
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 1rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-icon {
+  color: var(--accent);
+  font-size: 1.3rem;
+  transition: transform 0.25s ease;
+}
+
+.faq-icon.is-rotated {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  padding: 0 1.2rem;
+}
+
+.faq-answer.is-open {
+  max-height: 200px;
+  padding: 0 1.2rem 1rem;
+}
+.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+@media (max-width: 600px) {
+  .product-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cart-summary {
+    flex-direction: column;
+    gap: 0.3rem;
+    text-align: center;
+  }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qehwa Studio | Interactive Web Elements</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="logo">Qehwa Studio</div>
+    <button class="theme-toggle js-theme-toggle" aria-label="Toggle dark mode">
+      <span class="theme-toggle__icon">🌙</span>
+    </button>
+  </header>
+
+  
+  <section class="hero">
+    <h1>Handcrafted Qehwa, Delivered Warm</h1>
+    <p>Place your order below — every click updates your cart in real time.</p>
+  </section>
+
+  
+  <section class="order-section">
+    <h2>Place Your Order</h2>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=300&h=300&fit=crop" alt="Kashmiri Qehwa cup" class="product-card__img">
+      <div class="product-card__info">
+        <h3>Kashmiri Qehwa</h3>
+        <p class="product-card__price">Rs. 250 <span class="per-cup">/ cup</span></p>
+
+        <div class="quantity-control">
+          <button class="qty-btn js-qty-decrease" aria-label="Decrease quantity">−</button>
+          <span class="qty-value js-qty-value">1</span>
+          <button class="qty-btn js-qty-increase" aria-label="Increase quantity">+</button>
+        </div>
+
+        <button class="add-to-cart js-add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=300&h=300&fit=crop" alt="Saffron Qehwa cup" class="product-card__img">
+      <div class="product-card__info">
+        <h3>Saffron Special</h3>
+        <p class="product-card__price">Rs. 320 <span class="per-cup">/ cup</span></p>
+
+        <div class="quantity-control">
+          <button class="qty-btn js-qty-decrease" aria-label="Decrease quantity">−</button>
+          <span class="qty-value js-qty-value">1</span>
+          <button class="qty-btn js-qty-increase" aria-label="Increase quantity">+</button>
+        </div>
+
+        <button class="add-to-cart js-add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=300&h=300&fit=crop" alt="Rose Qehwa cup" class="product-card__img">
+      <div class="product-card__info">
+        <h3>Rose Qehwa</h3>
+        <p class="product-card__price">Rs. 280 <span class="per-cup">/ cup</span></p>
+
+        <div class="quantity-control">
+          <button class="qty-btn js-qty-decrease" aria-label="Decrease quantity">−</button>
+          <span class="qty-value js-qty-value">1</span>
+          <button class="qty-btn js-qty-increase" aria-label="Increase quantity">+</button>
+        </div>
+
+        <button class="add-to-cart js-add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300&h=300&fit=crop" alt="Almond Qehwa cup" class="product-card__img">
+      <div class="product-card__info">
+        <h3>Almond Qehwa</h3>
+        <p class="product-card__price">Rs. 300 <span class="per-cup">/ cup</span></p>
+
+        <div class="quantity-control">
+          <button class="qty-btn js-qty-decrease" aria-label="Decrease quantity">−</button>
+          <span class="qty-value js-qty-value">1</span>
+          <button class="qty-btn js-qty-increase" aria-label="Increase quantity">+</button>
+        </div>
+
+        <button class="add-to-cart js-add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://loremflickr.com/300/300/masalachai,spices" alt="Cardamom Qehwa cup" class="product-card__img">
+      <div class="product-card__info">
+        <h3>Cardamom Classic</h3>
+        <p class="product-card__price">Rs. 230 <span class="per-cup">/ cup</span></p>
+
+        <div class="quantity-control">
+          <button class="qty-btn js-qty-decrease" aria-label="Decrease quantity">−</button>
+          <span class="qty-value js-qty-value">1</span>
+          <button class="qty-btn js-qty-increase" aria-label="Increase quantity">+</button>
+        </div>
+
+        <button class="add-to-cart js-add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    
+    <div class="cart-summary">
+      <p>Items in cart: <span class="js-cart-count">0</span></p>
+      <p>Total: Rs. <span class="js-cart-total">0</span></p>
+    </div>
+  </section>
+
+
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question js-faq-toggle">
+        How fresh is the Qehwa?
+        <span class="faq-icon js-faq-icon">+</span>
+      </button>
+      <div class="faq-answer js-faq-answer">
+        <p>Every cup is brewed fresh to order using hand-ground spices — nothing sits pre-made.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question js-faq-toggle">
+        Do you offer delivery?
+        <span class="faq-icon js-faq-icon">+</span>
+      </button>
+      <div class="faq-answer js-faq-answer">
+        <p>Yes, we deliver across the city within 45 minutes of order confirmation.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question js-faq-toggle">
+        Can I customize sweetness?
+        <span class="faq-icon js-faq-icon">+</span>
+      </button>
+      <div class="faq-answer js-faq-answer">
+        <p>Absolutely — just leave a note at checkout for mild, regular, or extra sweet.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Qehwa Studio. Built for DecodeLabs Internship — Project 3.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
